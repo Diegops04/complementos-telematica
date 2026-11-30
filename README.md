@@ -33,7 +33,7 @@ Lo generé con el chat de GitHub Copilot en VS Code con este prompt:
 
 > Crea un script sencillo en Python llamado subred.py que pida al usuario una dirección IP con su prefijo, por ejemplo 192.168.100.37/22, y muestre la máscara en formato decimal, la dirección de red, la dirección de broadcast y el número de equipos que caben.
 
-Lo ejecuté con varias direcciones (un /22, un /30 y un texto que no es una IP) y comprobé los resultados a mano con el método del bloque.
+Lo ejecuté con varias direcciones (un /22, un /30 y un texto que no es una IP).
 
 Después le pregunté en el chat:
 
