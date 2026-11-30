@@ -12,6 +12,8 @@ try:
     print(f"Máscara: {red.netmask}")
     print(f"Dirección de red: {red.network_address}")
     print(f"Dirección de broadcast: {red.broadcast_address}")
+    print(f"Primera IP utilizable: {red.network_address + 1}")
+    print(f"Última IP utilizable: {red.broadcast_address - 1}")
     print(f"Número de equipos: {equipos}")
 except ValueError as error:
     print(f"Dirección IP no válida: {error}")
